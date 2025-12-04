@@ -190,7 +190,7 @@ export default function HomePage() {
             className="flex items-center gap-5 mt-16"
           >
             {[
-              { icon: "mdi:linkedin", href: "https://linkedin.com" },
+              { icon: "mdi:linkedin", href: "https://www.linkedin.com/in/albertleong/" },
             ].map((social, index) => (
               <motion.a
                 key={index}
